@@ -27,6 +27,7 @@ class ProjectItem {
       coverColor: Color(0xFFD8E2DF),
       accentTextColor: Color(0xFF224038),
       githubUrl: 'https://github.com/Ah-ad7878/Notepad',
+      coverImageAsset: 'assets/images/home.png',
     ),
     ProjectItem(
       title: 'DukaanScan',
@@ -36,6 +37,7 @@ class ProjectItem {
       accentTextColor: Color(0xFF5A4636),
       githubUrl:
           'https://github.com/Ah-ad7878/DukaanScan-App/tree/main/dukan_scan',
+      coverImageAsset: 'assets/images/dukaan.jpeg',
     ),
     ProjectItem(
       title: 'Rickshaw Rush',
@@ -44,6 +46,7 @@ class ProjectItem {
       coverColor: Color(0xFFDCDEEC),
       accentTextColor: Color(0xFF3A3E59),
       githubUrl: 'https://github.com/Ah-ad7878/rickshaw_rush_game',
+      coverImageAsset: 'assets/images/game.png',
     ),
     ProjectItem(
       title: 'Smart Calculator',
