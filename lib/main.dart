@@ -70,7 +70,10 @@ class _PortfolioHomePageState extends State<PortfolioHomePage> {
             ),
 
             SelectedWorkSection(key: _workKey),
-            AboutSection(key: _aboutKey),
+            AboutSection(
+              key: _aboutKey,
+              profileImageAsset: 'assets/images/Ahmad.png',
+            ),
           ],
         ),
       ),
