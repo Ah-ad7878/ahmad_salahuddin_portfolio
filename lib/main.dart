@@ -2,6 +2,7 @@ import 'package:ahmad_salahuddin_portfolio/HomePage_Widgets/role_text_colum.dart
 import 'package:ahmad_salahuddin_portfolio/Theme/App_themes.dart';
 import 'package:ahmad_salahuddin_portfolio/HomePage_Widgets/nav_bar.dart';
 import 'package:ahmad_salahuddin_portfolio/about_page_widgets/about_section.dart';
+import 'package:ahmad_salahuddin_portfolio/get_in_touch/footer_section.dart';
 import 'package:ahmad_salahuddin_portfolio/work_page_Widgets/selected_work_section.dart';
 import 'package:material_ui/material_ui.dart';
 
@@ -74,6 +75,8 @@ class _PortfolioHomePageState extends State<PortfolioHomePage> {
               key: _aboutKey,
               profileImageAsset: 'assets/images/Ahmad.png',
             ),
+
+            FooterSection(key: _getInTouchKey),
           ],
         ),
       ),
