@@ -67,5 +67,15 @@ class ProjectItem {
       githubUrl: 'https://github.com/Ah-ad7878/BatteryManager',
       coverImageAsset: 'assets/images/battery.png',
     ),
+
+    ProjectItem(
+      title: 'Tic Tac Toe',
+      year: '2025',
+      category: 'Native Android · Utility & UI',
+      coverColor: Color(0xFFE2DEC5),
+      accentTextColor: Color(0xFF4B472E),
+      githubUrl: 'https://github.com/Ah-ad7878/TicTacToe',
+      coverImageAsset: 'assets/images/game_two.png',
+    ),
   ];
 }
