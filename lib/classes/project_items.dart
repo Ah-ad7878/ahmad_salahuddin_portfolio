@@ -27,7 +27,7 @@ class ProjectItem {
       coverColor: Color(0xFFD8E2DF),
       accentTextColor: Color(0xFF224038),
       githubUrl: 'https://github.com/Ah-ad7878/Notepad',
-      coverImageAsset: 'assets/images/home.png',
+      coverImageAsset: 'assets/images/Home.png',
     ),
     ProjectItem(
       title: 'DukaanScan',
