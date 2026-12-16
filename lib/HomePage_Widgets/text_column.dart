@@ -1,6 +1,7 @@
 import 'package:ahmad_salahuddin_portfolio/Theme/App_themes.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:google_fonts/google_fonts.dart';
+import 'package:url_launcher/url_launcher.dart';
 
 import 'hero_action_button.dart';
 
@@ -13,7 +14,7 @@ class HeroTextColumn extends StatelessWidget {
   final Animation<double> descFade;
   final Animation<double> buttonsFade;
   final VoidCallback onViewWorkTap;
-  final VoidCallback onDownloadResumeTap;
+  final VoidCallback? onDownloadResumeTap;
 
   const HeroTextColumn({
     super.key,
@@ -25,8 +26,20 @@ class HeroTextColumn extends StatelessWidget {
     required this.descFade,
     required this.buttonsFade,
     required this.onViewWorkTap,
-    required this.onDownloadResumeTap,
+    this.onDownloadResumeTap,
   });
+
+  Future<void> _handleDownloadResume() async {
+    const String resumeUrl =
+        'https://drive.google.com/uc?export=download&id=APNI_FILE_ID_YAHAN_LIKHEIN';
+    final Uri uri = Uri.parse(resumeUrl);
+
+    await launchUrl(
+      uri,
+      mode: LaunchMode.externalApplication,
+      webOnlyWindowName: '_blank',
+    );
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -95,7 +108,7 @@ class HeroTextColumn extends StatelessWidget {
               HeroActionButton(
                 label: 'Download résumé',
                 isPrimary: false,
-                onTap: onDownloadResumeTap,
+                onTap: onDownloadResumeTap ?? _handleDownloadResume,
               ),
             ],
           ),
