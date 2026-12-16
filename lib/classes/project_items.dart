@@ -27,7 +27,7 @@ class ProjectItem {
       coverColor: Color(0xFFD8E2DF),
       accentTextColor: Color(0xFF224038),
       githubUrl: 'https://github.com/Ah-ad7878/Notepad',
-      coverImageAsset: 'assets/images/Home.png',
+      coverImageAsset: 'assets/images/notepad.png',
     ),
     ProjectItem(
       title: 'DukaanScan',
@@ -56,6 +56,16 @@ class ProjectItem {
       accentTextColor: Color(0xFF4B472E),
       githubUrl: 'https://github.com/Ah-ad7878/calculater',
       coverImageAsset: 'assets/images/calculator.jpeg',
+    ),
+
+    ProjectItem(
+      title: 'Battery Manager',
+      year: '2025',
+      category: 'Native Android · Utility & UI',
+      coverColor: Color(0xFFE2DEC5),
+      accentTextColor: Color(0xFF4B472E),
+      githubUrl: 'https://github.com/Ah-ad7878/BatteryManager',
+      coverImageAsset: 'assets/images/battery.png',
     ),
   ];
 }
