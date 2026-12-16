@@ -31,7 +31,7 @@ class HeroTextColumn extends StatelessWidget {
 
   Future<void> _handleDownloadResume() async {
     const String resumeUrl =
-        'https://drive.google.com/uc?export=download&id=APNI_FILE_ID_YAHAN_LIKHEIN';
+        'https://drive.google.com/file/d/1uAp_or5D5qqT0ja6qEg_PYaoTI43yCDP/view?usp=sharing';
     final Uri uri = Uri.parse(resumeUrl);
 
     await launchUrl(

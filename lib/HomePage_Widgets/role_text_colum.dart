@@ -118,7 +118,6 @@ class _HeroSectionState extends State<HeroSection>
                       descFade: _descFade,
                       buttonsFade: _buttonsFade,
                       onViewWorkTap: widget.onViewWorkTap,
-                      onDownloadResumeTap: widget.onDownloadResumeTap,
                     ),
                   ],
                 )
@@ -138,7 +137,6 @@ class _HeroSectionState extends State<HeroSection>
                           descFade: _descFade,
                           buttonsFade: _buttonsFade,
                           onViewWorkTap: widget.onViewWorkTap,
-                          onDownloadResumeTap: widget.onDownloadResumeTap,
                         ),
                       ),
                     ),
